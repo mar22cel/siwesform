@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Siwes Form</title>
+    <style>
+    body {
+      padding: 50px;
+    }
+    .siwes-form {
+      max-width: 500px;
+      margin: auto;
+      padding: 30px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .btn {
+      width: 100%;
+    }
+    </style>
+</head>
+<body>
+    <div class="container-fluid siwes-form">
+        <h2>Siwes Form</h2>
+        <form action="index.php" method="post">
+            <div class="form-group">
+                <input type="text" class="form-control" id="fname" name="fname" placeholder="First Name" required>
+            </div>
+            <div class="form-group">
+                <input type="text" class="form-control" id="lname" name="lname" placeholder="Last Name" required>
+            </div>
+            <div class="form-group">
+                <input type="date" class="form-control" id="dob" name="dob" required>
+            </div>
+            <div class="form-group">
+                <input type="email" class="form-control" id="gmail" name="gmail" placeholder="E-Mail" required>
+            </div>
+            <div class="form-group">
+                <input type="tel" class="form-control" id="phoneno" name="phoneno" placeholder="Mobile No" required>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
